@@ -1,0 +1,21 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (avoid pushing large datasets)
+*.csv
+*.parquet
+
+# Environment files
+.env
+*.env
+*.DS_Store
+
+# Logs
+*.log
+
+# pdf
+*.pdf
